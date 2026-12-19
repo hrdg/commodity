@@ -1,0 +1,43 @@
+{
+  "status": "PASS_LOCAL_REPLAY",
+  "days": 652,
+  "execution_start": "2024-04-02",
+  "execution_end": "2026-12-09",
+  "panels": [
+    "early",
+    "legacy"
+  ],
+  "combinations": [
+    "add_D20",
+    "add_DOavg",
+    "add_DOvote",
+    "spare_D20",
+    "spare_DOavg",
+    "spare_DOvote",
+    "third_D20",
+    "third_DOavg",
+    "third_DOvote"
+  ],
+  "target_bounds": "PASS",
+  "prefix_invariance": "PASS",
+  "no_same_day_execution": "PASS",
+  "account_identity": "PASS",
+  "cmm_parent_rows": 5868,
+  "cmm_parent_lots": "EXACT",
+  "cmm_parent_equity_max_abs_error": 2.3283064365386963e-10,
+  "cmm_parent_fee_max_abs_error": 2.2737367544323206e-13,
+  "upstream_pit": "PARTIAL",
+  "independent_forward": "NOT_RUN",
+  "live": "NOT_CERTIFIED",
+  "python": "3.9.6",
+  "sources": {
+    "asphalt_addcap90_cmm3_v1/PRE_REPRO.md": "cf42ef4cdfdba042dd21a6b1ea55814e69452fd9b00f9c8e6eb97f3bd36766d6",
+    "asphalt_addcap90_cmm3_v1/strategy.json": "3d2ce172334c47628d8ba4ac0f9acd9c0522dce236aa45a6207a45f783eaab48",
+    "asphalt_addcap90_cmm3_v1/code/run.py": "08b5d2e2c0bab2e476fad9f1e42566a37ebce17f27dfbc0ed12951bc8f881f86",
+    "asphalt_rulebased_ts_sharpcombine_v4/results/targets.csv": "3064f77f2a58ec1fe17f45d5d3c2e0e3c1ccc3814253bfe4d5342e51475322ee",
+    "asphalt_cmm_ensemble_v1/results/targets.csv": "ddb58522fdb782c9e2ae03cd9f0c5cd49526bd3e1653fe380ebb9a45d0d1dd60",
+    "asphalt_cmm_ensemble_v1/results/daily.csv.gz": "7a893f3bd0af69110a2d0afb3780ab5b68ab66968532fdad6cb5ab69b6164ed5",
+    "asphalt_bu_risk_budget_v1/results/path.csv": "318c02660f1bd2e6d290dfc94f707ad25ab993ced6f0b2b9725098a0085e0216",
+    "asphalt_bu_risk_budget_v1/code/run.py": "355be1d4d6473de6160535db8d71cf886dc3c67c9d71678ce5586deccd8f43a1"
+  }
+}
